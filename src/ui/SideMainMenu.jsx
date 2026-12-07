@@ -1,0 +1,90 @@
+import {
+  HiOutlineHome,
+  HiOutlineClipboardDocumentList,
+  HiOutlineCircleStack,
+  HiOutlineComputerDesktop,
+} from "react-icons/hi2";
+import { NavLink } from "react-router-dom";
+import styled from "styled-components";
+
+const NavList = styled.ul`
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+`;
+
+const NavStyleLink = styled(NavLink)`
+  &:link,
+  &:visited {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+
+    color: var(--color-grey-600);
+    font-size: 1.6rem;
+    font-weight: 500;
+
+    padding: 1rem 2.4rem;
+    transition: all 0.3s ease-in-out;
+  }
+
+  &:hover,
+  &:active,
+  &.active:link,
+  &.active:visited {
+    color: var(--color-grey-800);
+    background-color: var(--color-grey-100);
+    border-radius: var(--border-radius-sm);
+  }
+
+  & svg {
+    width: 2.4rem;
+    height: 2.4rem;
+    color: var(--color-grey-400);
+    transition: all 0.3 ease-in-out;
+  }
+
+  &:hover svg,
+  &:active svg,
+  &.active:link svg,
+  &.active:visited svg {
+    color: var(--color-brand-600);
+  }
+`;
+
+const SideMainMenu = () => {
+  return (
+    <nav>
+      <NavList>
+        <li>
+          <NavStyleLink to="/dashboard">
+            <HiOutlineHome />
+            <span>Dashboard</span>
+          </NavStyleLink>
+        </li>
+
+        <li>
+          <NavStyleLink to="/strategic-plan">
+            <HiOutlineClipboardDocumentList />
+            <span>Strategic Plan</span>
+          </NavStyleLink>
+        </li>
+
+        <li>
+          <NavStyleLink to="/research">
+            <HiOutlineCircleStack />
+            <span>Research Uploads</span>
+          </NavStyleLink>
+        </li>
+        <li>
+          <NavStyleLink to="/monitoring">
+            <HiOutlineComputerDesktop />
+            <span>Monitoring Tools</span>
+          </NavStyleLink>
+        </li>
+      </NavList>
+    </nav>
+  );
+};
+
+export default SideMainMenu;
