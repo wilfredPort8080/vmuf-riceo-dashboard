@@ -6,7 +6,7 @@ import {
   Navigate,
 } from "react-router-dom";
 import AppLayout from "./ui/AppLayout";
-import Dashboard from "./pages/dashboard";
+import Dashboard from "./pages/Dashboard";
 import StrategicPlan from "./pages/StrategicPlan";
 import ToasterNotification from "./ui/ToasterNotification";
 import Monitoring from "./pages/Monitioring";
