@@ -33,7 +33,7 @@ const DashboardFilter = () => {
       <SortBy
         sortField={"KRA"}
         options={[
-          { value: "all", label: "All Key Results Area" },
+          { value: "All", label: "All Key Results Area" },
           {
             value: "Capacity",
             label: "KRA 1.1: Capacity",

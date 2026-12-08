@@ -32,7 +32,7 @@ const Footer = styled.footer`
   padding: 1.2rem 2rem;
   font-size: 1rem;
   text-align: center;
-  opacity: ${(propsFooter) => (propsFooter.$sideOpen ? 1 : 0)};
+  opacity: ${(propsFooter) => (propsFooter.$sideOpen ? 1 : 1)};
   transition: opacity 0.3s ease-in-out;
 `;
 
@@ -48,7 +48,12 @@ const SideBarNav = () => {
       </ContentWrapper>
 
       <Footer $sideOpen={sideOpen}>
-        &copy; all rights reserved {new Date().getFullYear()}
+        {sideOpen ? (
+          <p>&copy; all rights reserved {new Date().getFullYear()}</p>
+        ) : (
+          ""
+        )}
+        {sideOpen ? <span>version 1.0</span> : <span>v1.0</span>}
       </Footer>
     </StyledSideBarNav>
   );

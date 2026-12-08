@@ -124,4 +124,46 @@ export const strategicPlanData = [
     target: 20,
     actual: 19,
   },
+
+  //2026-2027
+  {
+    id: 11,
+    academicYear: "2026-2027",
+    kra: "Capacity",
+    kpis: "Faculty Research Training",
+    target: 70,
+    actual: 62,
+  },
+  {
+    id: 12,
+    academicYear: "2026-2027",
+    kra: "Dissemination",
+    kpis: "Conference Presentations",
+    target: 30,
+    actual: 25,
+  },
+  {
+    id: 13,
+    academicYear: "2026-2027",
+    kra: "Copyrighted",
+    kpis: "Copyright Applications",
+    target: 8,
+    actual: 7,
+  },
+  {
+    id: 14,
+    academicYear: "2026-2027",
+    kra: "Publication",
+    kpis: "Scopus Publications",
+    target: 50,
+    actual: 48,
+  },
+  {
+    id: 15,
+    academicYear: "2026-2027",
+    kra: "Linkages",
+    kpis: "Research Partnerships",
+    target: 20,
+    actual: 19,
+  },
 ];
