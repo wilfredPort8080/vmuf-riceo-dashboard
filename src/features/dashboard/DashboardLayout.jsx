@@ -45,10 +45,6 @@ const DashboardLayout = () => {
 
   if (isLoading) return <Loader />;
 
-  console.log("KRA:", kra);
-  console.log("Data Count:", strategicPlanData?.length);
-  console.log("Filtered Count:", filteredData?.length);
-
   const totalPlan = filteredData.length;
 
   const totalTarget = filteredData.reduce((acc, cur) => acc + cur.target, 0);
