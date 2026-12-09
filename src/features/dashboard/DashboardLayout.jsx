@@ -9,8 +9,8 @@ import DashboardBox from "../../ui/Dashboardbox";
 import DashboardBarChart from "./DashboardBarChart";
 import DashboardCompletionRate from "./DashboardCompletionRate";
 import DashboardLineChart from "./DashboardLineChart";
-import useStrategicPlan from "../strategicplan/useStrategicPlan";
 import Loader from "../../ui/Loader";
+import useDashboard from "./useDashboard";
 
 const StyledDashboardLayout = styled.div`
   display: grid;
@@ -22,7 +22,7 @@ const StyledDashboardLayout = styled.div`
 `;
 
 const DashboardLayout = () => {
-  const { strategicPlanData, isLoading } = useStrategicPlan();
+  const { strategicPlanData, isLoading } = useDashboard();
 
   const [searchParams] = useSearchParams();
 
@@ -44,6 +44,10 @@ const DashboardLayout = () => {
   }, [academicYear, kra, strategicPlanData]);
 
   if (isLoading) return <Loader />;
+
+  console.log("KRA:", kra);
+  console.log("Data Count:", strategicPlanData?.length);
+  console.log("Filtered Count:", filteredData?.length);
 
   const totalPlan = filteredData.length;
 

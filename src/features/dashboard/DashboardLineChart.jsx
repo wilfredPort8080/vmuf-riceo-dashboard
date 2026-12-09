@@ -43,8 +43,6 @@ const DashboardLineChart = ({ filteredData, academicYear }) => {
     );
   }, [filteredData]);
 
-  console.log(academicYear);
-
   return (
     <StyledLineChart>
       <Heading as="h3">{academicYear} Academic Year</Heading>
