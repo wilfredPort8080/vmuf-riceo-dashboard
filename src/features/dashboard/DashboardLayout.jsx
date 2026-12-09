@@ -33,11 +33,11 @@ const DashboardLayout = () => {
     let data = strategicPlanData;
 
     if (academicYear !== "All") {
-      data = data.filter((item) => item.academicYear === academicYear);
+      data = data?.filter((item) => item.academicYear === academicYear);
     }
 
     if (kra !== "All") {
-      data = data.filter((item) => item.kra === kra);
+      data = data?.filter((item) => item.kra === kra);
     }
 
     return data;
