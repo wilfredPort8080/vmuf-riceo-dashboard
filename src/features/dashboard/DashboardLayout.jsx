@@ -15,7 +15,7 @@ import Loader from "../../ui/Loader";
 const StyledDashboardLayout = styled.div`
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
-  grid-template-rows: repeat(15, minmax(50px, 1fr));
+  grid-template-rows: repeat(auto-fit, minmax(50px, 1fr));
   gap: 0.5rem;
 
   margin-top: 1rem;
@@ -57,20 +57,20 @@ const DashboardLayout = () => {
       <StyledDashboardLayout>
         <DashboardBox>
           <AiFillDatabase />
-          <p>Total Data {totalPlan}</p>
+          <p>Total Data: {totalPlan}</p>
         </DashboardBox>
         <DashboardBox>
           <BiTargetLock />
-          <p>Total Target {totalTarget}</p>
+          <p>Total Target: {totalTarget}</p>
         </DashboardBox>
         <DashboardBox>
           <VscOutput />
-          <p>Total Output {totalActual}</p>
+          <p>Total Output: {totalActual}</p>
         </DashboardBox>
         <DashboardBox>
           <MdDataUsage />
           <p>
-            Completion Rate{" "}
+            Completion Rate:{" "}
             {Number.isNaN(Number(completionRate)) ? 0 : completionRate}
           </p>
         </DashboardBox>

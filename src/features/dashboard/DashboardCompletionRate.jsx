@@ -36,7 +36,7 @@ const DashboardCompletionRate = ({ completionRate }) => {
             dataKey="value"
             cornerRadius={10}
             background
-            animationDuration={1000}
+            animationDuration={3500}
             animationEasing="ease-out"
           />
           <text

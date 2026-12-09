@@ -70,6 +70,8 @@ const DashboardBarChart = ({ filteredData }) => {
             name="Actual"
             fill="#8884d8"
             radius={[5, 5, 0, 0]}
+            animationDuration={3500}
+            animationEasing="ease-out"
           />
 
           <Bar
@@ -77,6 +79,8 @@ const DashboardBarChart = ({ filteredData }) => {
             name="Target"
             fill="#82ca9d"
             radius={[5, 5, 0, 0]}
+            animationDuration={3500}
+            animationEasing="ease-out"
           />
         </BarChart>
       </ResponsiveContainer>

@@ -6,10 +6,10 @@ const apiFetchStrategicPlan = async ({ pagination, filter, sortBy }) => {
 
   // Academic Year Filter
   if (filter) query = query.eq(filter.field, filter.value);
-  console.log(filter);
+
   // KRA Filter
   if (sortBy) query = query.eq(sortBy.field, sortBy.value);
-  console.log(sortBy);
+
   if (pagination) {
     const from = (pagination - 1) * PAGE_SIZE;
     const to = from + PAGE_SIZE - 1;
