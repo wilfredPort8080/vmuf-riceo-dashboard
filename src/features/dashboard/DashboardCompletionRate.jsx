@@ -46,7 +46,12 @@ const DashboardCompletionRate = ({ completionRate }) => {
             dominantBaseline="middle"
             fill="var(--color-grey-900)"
           >
-            {Number.isNaN(Number(completionRate)) ? 0 : completionRate}%
+            {Number.isNaN(Number(completionRate))
+              ? 0
+              : completionRate > 100
+                ? 100
+                : completionRate}
+            %
           </text>
 
           <text

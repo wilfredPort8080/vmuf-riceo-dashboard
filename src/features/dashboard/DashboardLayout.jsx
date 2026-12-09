@@ -75,7 +75,11 @@ const DashboardLayout = () => {
           <MdDataUsage />
           <p>
             Completion Rate:{" "}
-            {Number.isNaN(Number(completionRate)) ? 0 : completionRate}
+            {Number.isNaN(Number(completionRate))
+              ? 0
+              : completionRate > 100
+                ? 100
+                : completionRate}
           </p>
         </DashboardBox>
 
